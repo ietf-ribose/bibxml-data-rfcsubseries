@@ -1,0 +1,27 @@
+<referencegroup anchor="BCP250" target="https://www.rfc-editor.org/info/bcp250">
+  <reference anchor="RFC10102" target="https://www.rfc-editor.org/info/rfc10102">
+    <front>
+      <title>Guidance to Avoid Carrying Resource Public Key Infrastructure (RPKI) Validation States in BGP Path Attributes</title>
+      <seriesInfo name="DOI" value="10.17487/RFC10102"/>
+      <seriesInfo name="BCP" value="250"/>
+      <seriesInfo name="RFC" value="10102"/>
+      <seriesInfo name="IETF"/>
+      <author initials="J." surname="Snijders" fullname="J. Snijders"/>
+      <author initials="T." surname="Fiebig" fullname="T. Fiebig"/>
+      <author initials="M. A." surname="Stucchi" fullname="M. A. Stucchi"/>
+      <author>
+        <organization>RFC Publisher</organization>
+      </author>
+      <author>
+        <organization>RFC Series</organization>
+      </author>
+      <date month="November" year="2026"/>
+      <workgroup>SIDR Operations</workgroup>
+      <keyword>network stability</keyword>
+      <abstract>
+        <t>This document provides guidance to avoid carrying validation states derived from the Resource Public Key Infrastructure (RPKI) in Border Gateway Protocol (BGP) Path Attributes whose change triggers a BGP UPDATE being sent across External BGP (EBGP) sessions. Annotating routes with BGP Path Attributes carried across EBGP sessions to signal validation states may cause needless flooding of BGP UPDATE messages through the global Internet routing system, for example, when Route Origin Authorizations (ROAs) are issued, or are revoked, or when RPKI-To-Router (RTR) sessions are terminated.</t>
+        <t>Operators should ensure RPKI-derived validation states are not signaled in BGP Path Attributes whose change triggers a BGP UPDATE being sent across EBGP sessions. Specifically, operators should not associate BGP Prefix Origin Validation state with BGP routes using any form of BGP Communities carried across EBGP sessions.</t>
+      </abstract>
+    </front>
+  </reference>
+</referencegroup>
