@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC1930"/>
       <seriesInfo name="BCP" value="6"/>
       <seriesInfo name="RFC" value="1930"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Hawkinson" fullname="J. Hawkinson"/>
       <author initials="T." surname="Bates" fullname="T. Bates"/>
       <author>
@@ -39,7 +38,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6996"/>
       <seriesInfo name="BCP" value="6"/>
       <seriesInfo name="RFC" value="6996"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Mitchell" fullname="J. Mitchell"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -61,7 +59,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7300"/>
       <seriesInfo name="BCP" value="6"/>
       <seriesInfo name="RFC" value="7300"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Haas" fullname="J. Haas"/>
       <author initials="J." surname="Mitchell" fullname="J. Mitchell"/>
       <author>

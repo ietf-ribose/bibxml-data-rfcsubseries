@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8552"/>
       <seriesInfo name="BCP" value="222"/>
       <seriesInfo name="RFC" value="8552"/>
-      <seriesInfo name="IETF"/>
       <author initials="D." surname="Crocker" fullname="D. Crocker"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -28,7 +27,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8553"/>
       <seriesInfo name="BCP" value="222"/>
       <seriesInfo name="RFC" value="8553"/>
-      <seriesInfo name="IETF"/>
       <author initials="D." surname="Crocker" fullname="D. Crocker"/>
       <author>
         <organization>RFC Publisher</organization>

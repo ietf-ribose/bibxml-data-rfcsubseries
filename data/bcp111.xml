@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4181"/>
       <seriesInfo name="BCP" value="111"/>
       <seriesInfo name="RFC" value="4181"/>
-      <seriesInfo name="IETF"/>
       <author initials="C." surname="Heard" fullname="C. Heard" role="editor"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -29,7 +28,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4841"/>
       <seriesInfo name="BCP" value="111"/>
       <seriesInfo name="RFC" value="4841"/>
-      <seriesInfo name="IETF"/>
       <author initials="C." surname="Heard" fullname="C. Heard" role="editor"/>
       <author>
         <organization>RFC Publisher</organization>

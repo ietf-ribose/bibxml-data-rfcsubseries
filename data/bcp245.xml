@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC9945"/>
       <seriesInfo name="BCP" value="245"/>
       <seriesInfo name="RFC" value="9945"/>
-      <seriesInfo name="IETF"/>
       <author initials="L." surname="Eggert" fullname="L. Eggert" role="editor"/>
       <author initials="E." surname="Lear" fullname="E. Lear" role="editor"/>
       <author>

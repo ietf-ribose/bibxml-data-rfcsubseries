@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4289"/>
       <seriesInfo name="BCP" value="13"/>
       <seriesInfo name="RFC" value="4289"/>
-      <seriesInfo name="IETF"/>
       <author initials="N." surname="Freed" fullname="N. Freed"/>
       <author initials="J." surname="Klensin" fullname="J. Klensin"/>
       <author>
@@ -32,7 +31,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6838"/>
       <seriesInfo name="BCP" value="13"/>
       <seriesInfo name="RFC" value="6838"/>
-      <seriesInfo name="IETF"/>
       <author initials="N." surname="Freed" fullname="N. Freed"/>
       <author initials="J." surname="Klensin" fullname="J. Klensin"/>
       <author initials="T." surname="Hansen" fullname="T. Hansen"/>
@@ -55,8 +53,7 @@
       <seriesInfo name="DOI" value="10.17487/RFC9694"/>
       <seriesInfo name="BCP" value="13"/>
       <seriesInfo name="RFC" value="9694"/>
-      <seriesInfo name="IETF"/>
-      <author initials="M.J." surname="D&#xFC;rst" fullname="M.J. D&#xFC;rst"/>
+      <author initials="M.J." surname="Dürst" fullname="M.J. Dürst"/>
       <author>
         <organization>RFC Publisher</organization>
       </author>

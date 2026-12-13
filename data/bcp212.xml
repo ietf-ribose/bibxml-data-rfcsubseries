@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8252"/>
       <seriesInfo name="BCP" value="212"/>
       <seriesInfo name="RFC" value="8252"/>
-      <seriesInfo name="IETF"/>
       <author initials="W." surname="Denniss" fullname="W. Denniss"/>
       <author initials="J." surname="Bradley" fullname="J. Bradley"/>
       <author>
@@ -27,7 +26,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC10017"/>
       <seriesInfo name="BCP" value="212"/>
       <seriesInfo name="RFC" value="10017"/>
-      <seriesInfo name="IETF"/>
       <author initials="A." surname="Parecki" fullname="A. Parecki"/>
       <author initials="P." surname="De Ryck" fullname="P. De Ryck"/>
       <author initials="D." surname="Waite" fullname="D. Waite"/>

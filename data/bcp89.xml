@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC3819"/>
       <seriesInfo name="BCP" value="89"/>
       <seriesInfo name="RFC" value="3819"/>
-      <seriesInfo name="IETF"/>
       <author initials="P." surname="Karn" fullname="P. Karn" role="editor"/>
       <author initials="C." surname="Bormann" fullname="C. Bormann"/>
       <author initials="G." surname="Fairhurst" fullname="G. Fairhurst"/>
@@ -37,7 +36,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC9599"/>
       <seriesInfo name="BCP" value="89"/>
       <seriesInfo name="RFC" value="9599"/>
-      <seriesInfo name="IETF"/>
       <author initials="B." surname="Briscoe" fullname="B. Briscoe"/>
       <author initials="J." surname="Kaippallimalil" fullname="J. Kaippallimalil"/>
       <author>

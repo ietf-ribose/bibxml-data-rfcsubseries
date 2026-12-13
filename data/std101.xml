@@ -1,5 +1,6 @@
 <reference anchor="STD101" target="https://www.rfc-editor.org/info/std101">
   <front>
     <title>Internet Standard technical specification 101</title>
+    <date month="March" year="2025"/>
   </front>
 </reference>
