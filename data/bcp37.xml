@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC2780"/>
       <seriesInfo name="BCP" value="37"/>
       <seriesInfo name="RFC" value="2780"/>
-      <seriesInfo name="Legacy"/>
       <author initials="S." surname="Bradner" fullname="S. Bradner"/>
       <author initials="V." surname="Paxson" fullname="V. Paxson"/>
       <author>
@@ -31,7 +30,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC5237"/>
       <seriesInfo name="BCP" value="37"/>
       <seriesInfo name="RFC" value="5237"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Arkko" fullname="J. Arkko"/>
       <author initials="S." surname="Bradner" fullname="S. Bradner"/>
       <author>

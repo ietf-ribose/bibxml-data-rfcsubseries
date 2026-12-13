@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8711"/>
       <seriesInfo name="BCP" value="101"/>
       <seriesInfo name="RFC" value="8711"/>
-      <seriesInfo name="IETF"/>
       <author initials="B." surname="Haberman" fullname="B. Haberman"/>
       <author initials="J." surname="Hall" fullname="J. Hall"/>
       <author initials="J." surname="Livingood" fullname="J. Livingood"/>
@@ -31,7 +30,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8714"/>
       <seriesInfo name="BCP" value="101"/>
       <seriesInfo name="RFC" value="8714"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Arkko" fullname="J. Arkko"/>
       <author initials="T." surname="Hardie" fullname="T. Hardie"/>
       <author>
@@ -54,7 +52,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8717"/>
       <seriesInfo name="BCP" value="101"/>
       <seriesInfo name="RFC" value="8717"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Klensin" fullname="J. Klensin" role="editor"/>
       <author>
         <organization>RFC Publisher</organization>

@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC3967"/>
       <seriesInfo name="BCP" value="97"/>
       <seriesInfo name="RFC" value="3967"/>
-      <seriesInfo name="IETF"/>
       <author initials="R." surname="Bush" fullname="R. Bush"/>
       <author initials="T." surname="Narten" fullname="T. Narten"/>
       <author>
@@ -26,7 +25,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4897"/>
       <seriesInfo name="BCP" value="97"/>
       <seriesInfo name="RFC" value="4897"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Klensin" fullname="J. Klensin"/>
       <author initials="S." surname="Hartman" fullname="S. Hartman"/>
       <author>
@@ -47,7 +45,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8067"/>
       <seriesInfo name="BCP" value="97"/>
       <seriesInfo name="RFC" value="8067"/>
-      <seriesInfo name="IETF"/>
       <author initials="B." surname="Leiba" fullname="B. Leiba"/>
       <author>
         <organization>RFC Publisher</organization>

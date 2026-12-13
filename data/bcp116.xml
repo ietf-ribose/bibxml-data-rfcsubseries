@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4446"/>
       <seriesInfo name="BCP" value="116"/>
       <seriesInfo name="RFC" value="4446"/>
-      <seriesInfo name="IETF"/>
       <author initials="L." surname="Martini" fullname="L. Martini"/>
       <author>
         <organization>RFC Publisher</organization>

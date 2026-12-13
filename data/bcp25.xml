@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC2418"/>
       <seriesInfo name="BCP" value="25"/>
       <seriesInfo name="RFC" value="2418"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Bradner" fullname="S. Bradner"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -31,7 +30,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7776"/>
       <seriesInfo name="BCP" value="25"/>
       <seriesInfo name="RFC" value="7776"/>
-      <seriesInfo name="IETF"/>
       <author initials="P." surname="Resnick" fullname="P. Resnick"/>
       <author initials="A." surname="Farrel" fullname="A. Farrel"/>
       <author>
@@ -56,7 +54,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8716"/>
       <seriesInfo name="BCP" value="25"/>
       <seriesInfo name="RFC" value="8716"/>
-      <seriesInfo name="IETF"/>
       <author initials="P." surname="Resnick" fullname="P. Resnick"/>
       <author initials="A." surname="Farrel" fullname="A. Farrel"/>
       <author>

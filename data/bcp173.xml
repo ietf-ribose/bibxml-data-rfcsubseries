@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6484"/>
       <seriesInfo name="BCP" value="173"/>
       <seriesInfo name="RFC" value="6484"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Kent" fullname="S. Kent"/>
       <author initials="D." surname="Kong" fullname="D. Kong"/>
       <author initials="K." surname="Seo" fullname="K. Seo"/>
@@ -31,7 +30,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7382"/>
       <seriesInfo name="BCP" value="173"/>
       <seriesInfo name="RFC" value="7382"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Kent" fullname="S. Kent"/>
       <author initials="D." surname="Kong" fullname="D. Kong"/>
       <author initials="K." surname="Seo" fullname="K. Seo"/>

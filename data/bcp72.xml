@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC3552"/>
       <seriesInfo name="BCP" value="72"/>
       <seriesInfo name="RFC" value="3552"/>
-      <seriesInfo name="IAB"/>
       <author initials="E." surname="Rescorla" fullname="E. Rescorla"/>
       <author initials="B." surname="Korver" fullname="B. Korver"/>
       <author>
@@ -29,7 +28,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC9416"/>
       <seriesInfo name="BCP" value="72"/>
       <seriesInfo name="RFC" value="9416"/>
-      <seriesInfo name="IETF"/>
       <author initials="F." surname="Gont" fullname="F. Gont"/>
       <author initials="I." surname="Arce" fullname="I. Arce"/>
       <author>

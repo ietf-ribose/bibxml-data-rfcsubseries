@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6328"/>
       <seriesInfo name="BCP" value="164"/>
       <seriesInfo name="RFC" value="6328"/>
-      <seriesInfo name="IETF"/>
       <author initials="D." surname="Eastlake 3rd" fullname="D. Eastlake 3rd"/>
       <author>
         <organization>RFC Publisher</organization>

@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4521"/>
       <seriesInfo name="BCP" value="118"/>
       <seriesInfo name="RFC" value="4521"/>
-      <seriesInfo name="IETF"/>
       <author initials="K." surname="Zeilenga" fullname="K. Zeilenga"/>
       <author>
         <organization>RFC Publisher</organization>

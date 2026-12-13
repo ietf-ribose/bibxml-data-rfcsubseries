@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC3901"/>
       <seriesInfo name="BCP" value="91"/>
       <seriesInfo name="RFC" value="3901"/>
-      <seriesInfo name="IETF"/>
       <author initials="A." surname="Durand" fullname="A. Durand"/>
       <author initials="J." surname="Ihren" fullname="J. Ihren"/>
       <author>
@@ -30,7 +29,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC10001"/>
       <seriesInfo name="BCP" value="91"/>
       <seriesInfo name="RFC" value="10001"/>
-      <seriesInfo name="IETF"/>
       <author surname="Momoka" fullname="Momoka"/>
       <author initials="T." surname="Fiebig" fullname="T. Fiebig"/>
       <author>

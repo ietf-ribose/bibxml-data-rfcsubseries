@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC5406"/>
       <seriesInfo name="BCP" value="146"/>
       <seriesInfo name="RFC" value="5406"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Bellovin" fullname="S. Bellovin"/>
       <author>
         <organization>RFC Publisher</organization>

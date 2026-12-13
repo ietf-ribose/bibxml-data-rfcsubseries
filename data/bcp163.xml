@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6303"/>
       <seriesInfo name="BCP" value="163"/>
       <seriesInfo name="RFC" value="6303"/>
-      <seriesInfo name="IETF"/>
       <author initials="M." surname="Andrews" fullname="M. Andrews"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -31,7 +30,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7793"/>
       <seriesInfo name="BCP" value="163"/>
       <seriesInfo name="RFC" value="7793"/>
-      <seriesInfo name="IETF"/>
       <author initials="M." surname="Andrews" fullname="M. Andrews"/>
       <author>
         <organization>RFC Publisher</organization>

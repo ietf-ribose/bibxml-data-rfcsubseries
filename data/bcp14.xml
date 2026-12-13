@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC2119"/>
       <seriesInfo name="BCP" value="14"/>
       <seriesInfo name="RFC" value="2119"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Bradner" fullname="S. Bradner"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -28,7 +27,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8174"/>
       <seriesInfo name="BCP" value="14"/>
       <seriesInfo name="RFC" value="8174"/>
-      <seriesInfo name="IETF"/>
       <author initials="B." surname="Leiba" fullname="B. Leiba"/>
       <author>
         <organization>RFC Publisher</organization>

@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8718"/>
       <seriesInfo name="BCP" value="226"/>
       <seriesInfo name="RFC" value="8718"/>
-      <seriesInfo name="IETF"/>
       <author initials="E." surname="Lear" fullname="E. Lear" role="editor"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -29,7 +28,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8719"/>
       <seriesInfo name="BCP" value="226"/>
       <seriesInfo name="RFC" value="8719"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Krishnan" fullname="S. Krishnan"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -52,7 +50,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC9137"/>
       <seriesInfo name="BCP" value="226"/>
       <seriesInfo name="RFC" value="9137"/>
-      <seriesInfo name="IETF"/>
       <author initials="M." surname="Duke" fullname="M. Duke"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -76,7 +73,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC9712"/>
       <seriesInfo name="BCP" value="226"/>
       <seriesInfo name="RFC" value="9712"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Daley" fullname="J. Daley"/>
       <author initials="S." surname="Turner" fullname="S. Turner"/>
       <author>

@@ -1,5 +1,6 @@
 <reference anchor="STD64" target="https://www.rfc-editor.org/info/std64">
   <front>
     <title>Internet Standard technical specification 64</title>
+    <date month="July" year="2003"/>
   </front>
 </reference>

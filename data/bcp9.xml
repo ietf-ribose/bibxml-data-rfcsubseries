@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC2026"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="2026"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Bradner" fullname="S. Bradner"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -30,7 +29,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC5657"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="5657"/>
-      <seriesInfo name="IETF"/>
       <author initials="L." surname="Dusseault" fullname="L. Dusseault"/>
       <author initials="R." surname="Sparks" fullname="R. Sparks"/>
       <author>
@@ -59,7 +57,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6410"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="6410"/>
-      <seriesInfo name="IETF"/>
       <author initials="R." surname="Housley" fullname="R. Housley"/>
       <author initials="D." surname="Crocker" fullname="D. Crocker"/>
       <author initials="E." surname="Burger" fullname="E. Burger"/>
@@ -81,7 +78,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7100"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="7100"/>
-      <seriesInfo name="IETF"/>
       <author initials="P." surname="Resnick" fullname="P. Resnick"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -101,7 +97,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7127"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="7127"/>
-      <seriesInfo name="IETF"/>
       <author initials="O." surname="Kolkman" fullname="O. Kolkman"/>
       <author initials="S." surname="Bradner" fullname="S. Bradner"/>
       <author initials="S." surname="Turner" fullname="S. Turner"/>
@@ -128,7 +123,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7475"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="7475"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Dawkins" fullname="S. Dawkins"/>
       <author>
         <organization>RFC Publisher</organization>
@@ -148,7 +142,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC8789"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="8789"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Halpern" fullname="J. Halpern" role="editor"/>
       <author initials="E." surname="Rescorla" fullname="E. Rescorla" role="editor"/>
       <author>
@@ -171,7 +164,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC9282"/>
       <seriesInfo name="BCP" value="9"/>
       <seriesInfo name="RFC" value="9282"/>
-      <seriesInfo name="IETF"/>
       <author initials="B." surname="Rosen" fullname="B. Rosen"/>
       <author>
         <organization>RFC Publisher</organization>

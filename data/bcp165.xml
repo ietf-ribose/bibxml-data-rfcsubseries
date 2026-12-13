@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6335"/>
       <seriesInfo name="BCP" value="165"/>
       <seriesInfo name="RFC" value="6335"/>
-      <seriesInfo name="IETF"/>
       <author initials="M." surname="Cotton" fullname="M. Cotton"/>
       <author initials="L." surname="Eggert" fullname="L. Eggert"/>
       <author initials="J." surname="Touch" fullname="J. Touch"/>
@@ -38,7 +37,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7605"/>
       <seriesInfo name="BCP" value="165"/>
       <seriesInfo name="RFC" value="7605"/>
-      <seriesInfo name="IETF"/>
       <author initials="J." surname="Touch" fullname="J. Touch"/>
       <author>
         <organization>RFC Publisher</organization>

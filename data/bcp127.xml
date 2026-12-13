@@ -5,7 +5,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC4787"/>
       <seriesInfo name="BCP" value="127"/>
       <seriesInfo name="RFC" value="4787"/>
-      <seriesInfo name="IETF"/>
       <author initials="F." surname="Audet" fullname="F. Audet" role="editor"/>
       <author initials="C." surname="Jennings" fullname="C. Jennings"/>
       <author>
@@ -30,7 +29,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC6888"/>
       <seriesInfo name="BCP" value="127"/>
       <seriesInfo name="RFC" value="6888"/>
-      <seriesInfo name="IETF"/>
       <author initials="S." surname="Perreault" fullname="S. Perreault" role="editor"/>
       <author initials="I." surname="Yamagata" fullname="I. Yamagata"/>
       <author initials="S." surname="Miyakawa" fullname="S. Miyakawa"/>
@@ -57,7 +55,6 @@
       <seriesInfo name="DOI" value="10.17487/RFC7857"/>
       <seriesInfo name="BCP" value="127"/>
       <seriesInfo name="RFC" value="7857"/>
-      <seriesInfo name="IETF"/>
       <author initials="R." surname="Penno" fullname="R. Penno"/>
       <author initials="S." surname="Perreault" fullname="S. Perreault"/>
       <author initials="M." surname="Boucadair" fullname="M. Boucadair" role="editor"/>
