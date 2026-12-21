@@ -1,0 +1,28 @@
+<referencegroup anchor="BCP249" target="https://www.rfc-editor.org/info/bcp249">
+  <reference anchor="RFC10095" target="https://www.rfc-editor.org/info/rfc10095">
+    <front>
+      <title>Protecting Credentials with HTTP APIs</title>
+      <seriesInfo name="DOI" value="10.17487/RFC10095"/>
+      <seriesInfo name="BCP" value="249"/>
+      <seriesInfo name="RFC" value="10095"/>
+      <author initials="R." surname="Salz" fullname="R. Salz"/>
+      <author initials="M." surname="Bishop" fullname="M. Bishop"/>
+      <author initials="M." surname="Kleidl" fullname="M. Kleidl"/>
+      <author>
+        <organization>RFC Publisher</organization>
+      </author>
+      <author>
+        <organization>RFC Series</organization>
+      </author>
+      <date month="December" year="2026"/>
+      <workgroup>Building Blocks for HTTP APIs</workgroup>
+      <keyword>password</keyword>
+      <keyword>credentials</keyword>
+      <keyword>api-key</keyword>
+      <keyword>cleartext</keyword>
+      <abstract>
+        <t>Redirecting HTTP requests to HTTPS is a common pattern for human-facing web resources. When this is done for authenticated HTTP API traffic, client credentials are exposed to the network. This document discusses the pitfalls of the redirect approach and makes deployment recommendations for authenticated HTTP APIs. It does not specify a protocol.</t>
+      </abstract>
+    </front>
+  </reference>
+</referencegroup>
